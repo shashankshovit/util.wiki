@@ -29,6 +29,9 @@ As some other languages, this utility makes javascript powerful to have circular
     - Secondary array element is array: Concatenate the two array elements.
   - Primary/Secondary array element is null/undefined: Consider the other non-null value.
 
+## Demo
+[You can find the demo html here.](https://github.com/shashankshovit/util/blob/master/ArrayPlusDemo.html)
+
 ## Examples
 1. first/last/sum
 ```
