@@ -4,6 +4,9 @@ Advanced Object class which lets you clone/deep copy objects and arrays. Whoa, t
 * **clone (static)**: Lets you deep copy an object. Reinitializes all copies of objects as ObjectPlus objects.
 * **toString**: Overrides the default Object.toString() and prints the key values in readable format instead of printing [object Object].
 
+## Demo
+[You can find the demo html here.](https://github.com/shashankshovit/util/blob/master/ObjectPlusDemo.html)
+
 ## Examples
 1. Clone
 ```
