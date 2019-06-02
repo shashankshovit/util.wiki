@@ -17,6 +17,9 @@ All the methods are static methods. Hence, object instantiation isn't required.
 * **isSet**: Checks if the given value is a set. Eg, new Set([1,1,2])
 * **isFunction**: Checks if the given value is a function. Eg, function(){}
 
+## Demo
+[You can find the demo html here.](https://github.com/shashankshovit/util/blob/master/Type.html)
+
 ## Examples
 1. Type.isNumber(56), Type.isNumber(new Number(56)) // true
 2. Type.isInteger(-3), Type.isNumber(new Number(-3)) // true
