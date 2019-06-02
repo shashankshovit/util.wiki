@@ -11,7 +11,7 @@ This utility file was primarily build for the usage of Gantt.
 * **convert**: The main method which converts the array of elements with parents details to the tree hierarchy.
 
 ## Demo
-[You can find the demo html here.](https://github.com/shashankshovit/util/blob/master/ArrayPlusDemo.html)
+[You can find the demo html here.](https://github.com/shashankshovit/util/blob/master/ArrayToTreeDemo.html)
 
 ## Examples
 ```
